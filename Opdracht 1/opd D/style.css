@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  border: 2px solid cyan;
+  margin: 10px;
+  padding: 10px;
+  min-height: 90vh;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  direction: rtl; 
+}
+
+.col {
+  border: 1px solid black;
+  padding: 6px;
+  text-align: left;
+  direction: ltr;
+}
