@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubbles</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .bg-cirkles {
+            min-height: 300vh;
+            background: radial-gradient(circle, #07336d, #080d2c);
+        }
+
+        .bubble-container {
+            position: relative;
+            min-height: 280vh;
+        }
+
+        .bubble {
+            width: 190px;
+            padding: 24px;
+        }
+
+        .bubble-1 {
+            position: fixed;
+            top: 30px;
+            left: 530px;
+        }
+
+        .bubble-2 {
+            position: sticky;
+            top: 20px;
+            margin-top: 155px;
+            margin-left: 730px;
+        }
+
+        .bubble-3 {
+            position: absolute;
+            top: 0;
+            left: 170px;
+        }
+
+        .bubble-4 {
+            position: absolute;
+            top: 385px;
+            left: 65px;
+        }
+
+        .bubble-5 {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+    </style>
+</head>
+
+<body class="bg-cirkles">
+
+    <div class="container border border-danger mt-4 p-4 bubble-container">
+
+        <div class="card bubble bubble-1">
+            <h2>I scroll with the page!</h2>
+        </div>
+
+        <div class="card bubble bubble-2">
+            <h2>I scroll with the page when I reach the top.</h2>
+        </div>
+
+        <div class="card bubble bubble-3">
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+            <h2>I have a little counter at the top right.</h2>
+        </div>
+
+        <div class="card bubble bubble-4">
+            <h2>I am a little to the right.</h2>
+        </div>
+
+        <div class="card bubble bubble-5">
+            <h2>I am at the bottom right.</h2>
+        </div>
+
+    </div>
+
+</body>
+</html>
